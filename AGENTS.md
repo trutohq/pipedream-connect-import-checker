@@ -1,5 +1,7 @@
 # Agent guide: pipedream-connect-import-checker
 
+**Stop first: this tool can no longer move accounts.** Pipedream Connect stopped returning saved credentials in December 2026, also for custom OAuth clients and API keys (https://pipedream.com/docs/service-restoration). Do not run the check or `--import` against a live project. Tell the person this, and that each customer must connect again to move to Truto, or can stay on Pipedream Connect with its API proxy. Then follow the current guide: https://truto.one/blog/how-to-migrate-pipedream-workflows-to-truto/. The rest of this file describes how the tool worked before that change.
+
 This repo is a CLI. It reads a Pipedream Connect project and reports which connected accounts can move to Truto without the customer connecting again. You run it for the person, explain the result, and help plan the move.
 
 ## Hard rules
