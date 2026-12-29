@@ -1,5 +1,7 @@
 # pipedream-connect-import-checker
 
+> **This tool can no longer move accounts.** Pipedream Connect stopped returning saved credentials in December 2026: `include_credentials` "is no longer supported (including for apps that use API keys or custom OAuth clients)" ([Pipedream's notes](https://pipedream.com/docs/service-restoration)). A dry run on a live project now finds no `movable` account, and `--import` has nothing to import. To move from Pipedream Connect to Truto, each customer connects again. Or you stay on Connect and call the apps through its API proxy. The current steps are in [How to migrate Pipedream Workflows to Truto](https://truto.one/blog/how-to-migrate-pipedream-workflows-to-truto/). The code and the text below describe how the tool worked before that change.
+
 Paste this into Claude Code, Cursor or Codex:
 
 ```text
@@ -8,7 +10,7 @@ Check which of my Pipedream Connect accounts can move to Truto, using github.com
 
 The agent clones this repo, reads [`AGENTS.md`](AGENTS.md), runs a read-only dry run, and explains the result. It moves a customer only after you say yes for that customer.
 
-Pipedream Workflows shuts down on March 31, 2027. Workflows data, including connected-account tokens, is deleted by April 30, 2027. Pipedream Connect is not affected.
+Pipedream Workflows went offline on December 4, 2026 and is deprecated since December 17, 2026. The export tool works until April 30, 2027, and Pipedream deletes all Workflows data that day, connected-account tokens included ([Pipedream's notice](https://pipedream.com/docs/workflows)). Pipedream Connect stays.
 
 This CLI answers one question before you move: **which of your Pipedream Connect accounts can move to another platform without the customer connecting again?**
 

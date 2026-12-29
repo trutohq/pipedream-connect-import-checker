@@ -1,8 +1,8 @@
 # pipedream-connect-import-checker
 
-> A CLI that checks which Pipedream Connect accounts can move to Truto without the customer connecting again. The default mode is a read-only dry run that writes a CSV and a JSON report with next steps per group. An opt-in import moves one customer at a time and deletes the Connect account only after the Truto account is verified.
+> A CLI that checked which Pipedream Connect accounts could move to Truto without the customer connecting again. It stopped being useful in December 2026, when Pipedream Connect stopped returning saved credentials.
 
-Pipedream Workflows shuts down on March 31, 2027. Pipedream Connect is not affected. Agents: read AGENTS.md first and follow its hard rules. A saved list-accounts file holds live tokens: pass it to --accounts-file and leave it unopened.
+This tool can no longer move accounts: Pipedream Connect stopped returning saved credentials in December 2026, also for custom OAuth clients and API keys (https://pipedream.com/docs/service-restoration). To move to Truto, each customer connects again. Current steps: https://truto.one/blog/how-to-migrate-pipedream-workflows-to-truto/. Pipedream Workflows is offline since December 4, 2026; its export tool and data end on April 30, 2027. Agents: read AGENTS.md first and follow its hard rules. A saved list-accounts file holds live tokens: pass it to --accounts-file and leave it unopened.
 
 ## Docs
 
